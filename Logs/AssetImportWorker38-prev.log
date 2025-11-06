@@ -1,0 +1,1315 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/staging' branch; Version is '6000.2.10f1 (d3d30d158480) revision 13882125'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'es' Physical Memory: 16310 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-benja" at "2025-11-06T08:20:44.9466605Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-11-06T08:20:44Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker38
+-projectPath
+C:/Users/benja/Evaluacion2
+-logFile
+Logs/AssetImportWorker38.log
+-srvPort
+49811
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/benja/Evaluacion2
+C:/Users/benja/Evaluacion2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [27220]  Target information:
+
+Player connection [27220]  * "[IP] 192.168.100.151 [Port] 0 [Flags] 2 [Guid] 3012224641 [EditorId] 3012224641 [Version] 1048832 [Id] WindowsEditor(7,BENJAMIN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27220]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3012224641 [EditorId] 3012224641 [Version] 1048832 [Id] WindowsEditor(7,BENJAMIN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27220] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27220] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10836, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.3+a4e98f1
+  Session Id:              a68676ed86e1438ea56c92a180fa9eb3
+  Correlation Id:          b3002936b09b20c7a71796d675beb8bd
+  External correlation Id: 7837920081369033597
+  Machine Id:              Lcaan0jf9HVY1Iujru12ljlfpAs=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-benja" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-benja-notifications" at "2025-11-06T08:20:44.9885055Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.91 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.10f1 (d3d30d158480)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/benja/Evaluacion2/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 (ID=0x2882)
+    Vendor:   NVIDIA
+    VRAM:     7957 MB
+    Driver:   32.0.15.8157
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56936
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002310 seconds.
+- Loaded All Assemblies, in  0.365 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.287 seconds
+Domain Reload Profiling: 648ms
+	BeginReloadAssembly (123ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (148ms)
+		LoadAssemblies (119ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (145ms)
+			TypeCache.Refresh (143ms)
+				TypeCache.ScanAssembly (131ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (287ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (252ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (42ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (56ms)
+			ProcessInitializeOnLoadAttributes (105ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674095846654-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.616 seconds
+Refreshing native plugins compatible for Editor in 1.24 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.514 seconds
+Domain Reload Profiling: 1125ms
+	BeginReloadAssembly (176ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (348ms)
+		LoadAssemblies (293ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (155ms)
+			TypeCache.Refresh (126ms)
+				TypeCache.ScanAssembly (116ms)
+			BuildScriptInfoCaches (22ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (514ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (420ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (291ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.09 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3873 unused Assets / (1.0 MB). Loaded Objects now: 4412.
+Memory consumption went from 169.7 MB to 168.6 MB.
+Total: 5.903700 ms (FindLiveObjects: 0.495400 ms CreateObjectMapping: 0.228200 ms MarkObjects: 4.156500 ms  DeleteObjects: 1.022600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 48032.151753 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/source
+  artifactKey: Guid(decaf272729ae8d4e823905e40ddd250) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/source using Guid(decaf272729ae8d4e823905e40ddd250) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '69bae6f4499706e7a012cd897dbbe249') in 0.0049674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.083205 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/source/bus.zip
+  artifactKey: Guid(806a2b6ceacc01246b153fa07b0bb6d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/source/bus.zip using Guid(806a2b6ceacc01246b153fa07b0bb6d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f44d07e4bf5519b95b82b8992217b629') in 0.0114948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.605006 seconds.
+  path: Assets/Scripts/GameManager.cs
+  artifactKey: Guid(7dda45117de92f444a5a6a8f18dbab0a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/GameManager.cs using Guid(7dda45117de92f444a5a6a8f18dbab0a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7536605678c0605e1b3c3a4142819554') in 0.0747644 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000190 seconds.
+  path: Assets/GalaxyBox1/Skybox3/textures/skybox3Z+.png
+  artifactKey: Guid(281130ff0afad45bbb11237bfd5283a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox3/textures/skybox3Z+.png using Guid(281130ff0afad45bbb11237bfd5283a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9b71e28674268bb6c0c59b629c881cb') in 0.0612635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/GalaxyBox1/Skybox6/textures/skyboxZ-.png
+  artifactKey: Guid(151de98fdcc5d40c5817c472941b684f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/textures/skyboxZ-.png using Guid(151de98fdcc5d40c5817c472941b684f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d15c23c8c6e93d42d434ca13a79a7b1') in 0.020127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Free Galaxy Background/Materials/Galaxy 08.mat
+  artifactKey: Guid(1f60da4ce606e69459c550c059aff632) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free Galaxy Background/Materials/Galaxy 08.mat using Guid(1f60da4ce606e69459c550c059aff632) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd8c80e534b8fa7af57bb5f537472dd9') in 0.033009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/kamisama/RGB_c0823fe4c3d3424f891a71f69d17d862_Leather_J01_Red_12cm.png
+  artifactKey: Guid(60469ebd4d4709049afff3437d7c0759) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/kamisama/RGB_c0823fe4c3d3424f891a71f69d17d862_Leather_J01_Red_12cm.png using Guid(60469ebd4d4709049afff3437d7c0759) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f53c37df79c5ebf5e5b2c9d49e8e1091') in 0.0180364 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/GalaxyBox1/Skybox5/textures/skybox5Z+.png
+  artifactKey: Guid(3ec8ba689b4ea49a4b8f6162bd9396c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox5/textures/skybox5Z+.png using Guid(3ec8ba689b4ea49a4b8f6162bd9396c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '24b75f8147031884b0a1787fa4202d0c') in 0.0222315 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/GalaxyBox1/Skybox6/textures/skyboxY-.png
+  artifactKey: Guid(4d20848fa4f39441a80da454d52bcfd7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/textures/skyboxY-.png using Guid(4d20848fa4f39441a80da454d52bcfd7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '80aa721e48b78d1a7eb485d7d614457f') in 0.0240597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/kamisama/thumbnail.jpg
+  artifactKey: Guid(abc06d538a0a88840be770d4e1f4c66a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/kamisama/thumbnail.jpg using Guid(abc06d538a0a88840be770d4e1f4c66a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '21be27ed3971068ac805da45e2070189') in 0.0198944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/GalaxyBox1/Skybox5/Resources
+  artifactKey: Guid(fa0b8af9237f2a04ab9b5bf20abc77f0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox5/Resources using Guid(fa0b8af9237f2a04ab9b5bf20abc77f0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '817a2bc952a0cf17e90447146c07dbe8') in 0.0105224 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/GalaxyBox1/Skybox5
+  artifactKey: Guid(ba774cd6ebf211441a4d0b8b60e84de4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox5 using Guid(ba774cd6ebf211441a4d0b8b60e84de4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '041c60ede9ff390f3d3aa8f99563ea99') in 0.011615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/GalaxyBox1/Skybox2/textures/skybox2Y-.png
+  artifactKey: Guid(e036e05fbf2e54232bab1bb331047588) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox2/textures/skybox2Y-.png using Guid(e036e05fbf2e54232bab1bb331047588) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f605fa4bad86f55c3d73d30cd9c7cfba') in 0.0193764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/GalaxyBox1/Skybox4/textures/skybox4X-.png
+  artifactKey: Guid(82a378a2302e54825a6e7e8e342e7775) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox4/textures/skybox4X-.png using Guid(82a378a2302e54825a6e7e8e342e7775) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f6a80c212472735db466c9f6522afa3e') in 0.0169425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/GalaxyBox1/Skybox3/Resources
+  artifactKey: Guid(252f3ea876a359e4fae7b1a1531036ca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox3/Resources using Guid(252f3ea876a359e4fae7b1a1531036ca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd55ab0da845a7de9bd86109c0e36902a') in 0.0133635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/GalaxyBox1/Skybox4/textures/skybox4Y-.png
+  artifactKey: Guid(b5701ea7509344356a81af2a3539d6b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox4/textures/skybox4Y-.png using Guid(b5701ea7509344356a81af2a3539d6b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4da85ca9ca4714acff6f38ed5c976a44') in 0.0192803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/GalaxyBox1/Skybox6/Resources
+  artifactKey: Guid(26d44b8a87a0c4644b43c1a7b44c8fe5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/Resources using Guid(26d44b8a87a0c4644b43c1a7b44c8fe5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '828b3b2a239a11d5b691b452d1ad1c75') in 0.0119485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/GalaxyBox1/Skybox6/textures/skyboxX-.png
+  artifactKey: Guid(284f71100911d4529b84d8f2d3fd2727) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/textures/skyboxX-.png using Guid(284f71100911d4529b84d8f2d3fd2727) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f5fa4acbf9e604e211a7c98bc1097a51') in 0.0189653 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/GalaxyBox1/Skybox6/textures/skyboxZ+.png
+  artifactKey: Guid(6d43e81f6e91d4f7993d31f87d994d26) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/textures/skyboxZ+.png using Guid(6d43e81f6e91d4f7993d31f87d994d26) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e03bb831d12e825fc8ba097d2c97a522') in 0.0201967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Free Galaxy Background/Materials/Galaxy 02.mat
+  artifactKey: Guid(d56798248d3397d4aa24c1c3b31e04bd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free Galaxy Background/Materials/Galaxy 02.mat using Guid(d56798248d3397d4aa24c1c3b31e04bd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5054146fbacd5e748fab3c59f9cc2e65') in 0.0170743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GalaxyBox1/Skybox5/textures/skybox5Z-.png
+  artifactKey: Guid(bf935db50135f4e83802fef879a849b2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox5/textures/skybox5Z-.png using Guid(bf935db50135f4e83802fef879a849b2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ea6c1a6c8943f94933d5c70a412cdc61') in 0.0223197 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/kamisama
+  artifactKey: Guid(b6ff329f34e663b4996f16a57cc6169d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/kamisama using Guid(b6ff329f34e663b4996f16a57cc6169d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc7534732da14704d290dedddb7989c1') in 0.0125258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/GalaxyBox1/Skybox4/textures/skybox4Z+.png
+  artifactKey: Guid(00dddb26db54a4a079496352d66f1d14) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox4/textures/skybox4Z+.png using Guid(00dddb26db54a4a079496352d66f1d14) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76a7669e7f4476b0f9b26c3e212f433a') in 0.0194398 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Materials/Mat_Projectile.mat
+  artifactKey: Guid(a6fda7b8c1fecf841b586891ba53c10c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials/Mat_Projectile.mat using Guid(a6fda7b8c1fecf841b586891ba53c10c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '576f9911e79133b3af8314c6053626a2') in 0.0153571 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/DeepSpaceSkyboxPack/GalacticGreen/Material/GalacticGreenMaterial.mat
+  artifactKey: Guid(42eaf2c5dbb13dc498f15df5a5b05fda) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/GalacticGreen/Material/GalacticGreenMaterial.mat using Guid(42eaf2c5dbb13dc498f15df5a5b05fda) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6d0d1b20fe918195ce5f789a3627b86e') in 0.0481883 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Free Galaxy Background/Materials/Galaxy 07.mat
+  artifactKey: Guid(12263b0d076e1044fb96e651295c6226) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free Galaxy Background/Materials/Galaxy 07.mat using Guid(12263b0d076e1044fb96e651295c6226) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1a81debdc94a47d5d4abc3122cd1e6ba') in 0.0189734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/DeepSpaceSkyboxPack/GalacticGreen/Textures/galacticgreen_left.tif
+  artifactKey: Guid(484552bdb42439747995db240af61c48) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/GalacticGreen/Textures/galacticgreen_left.tif using Guid(484552bdb42439747995db240af61c48) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '416f6f476fd122925db82cc7945886a6') in 0.0213357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/GalaxyBox1/Skybox1/Materials/skybox1Z+.mat
+  artifactKey: Guid(92557ad247e87ed4baa32501a3c7432c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox1/Materials/skybox1Z+.mat using Guid(92557ad247e87ed4baa32501a3c7432c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e26dc598fdec10aa63b0c647cc109ad') in 0.0162923 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/Materials
+  artifactKey: Guid(dfcfe54837585144199c9d114a5e8580) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/Materials using Guid(dfcfe54837585144199c9d114a5e8580) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '501ea08a3efb37a98a95a1bc948ceb0b') in 0.0116433 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/Convert.exe
+  artifactKey: Guid(6b34fc1ce389c464caec5f2036c8941f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/Convert.exe using Guid(6b34fc1ce389c464caec5f2036c8941f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6fad21409be2de8c81edba937bf5acb3') in 0.0127371 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/GalaxyBox1/Skybox1/Materials/skybox1Z-.mat
+  artifactKey: Guid(13444ae4ca5a62340a5d2a76b2984194) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox1/Materials/skybox1Z-.mat using Guid(13444ae4ca5a62340a5d2a76b2984194) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '678c7e760b24ccba510a0d1a6a9d5a68') in 0.0157225 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/License.txt
+  artifactKey: Guid(a08d68f975a7e4443b758afd0c353f45) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/License.txt using Guid(a08d68f975a7e4443b758afd0c353f45) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1386ffa2dd76c2a33471166ac4ef091') in 0.0140399 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/DeepSpaceSkyboxPack/DiverseSpace/Textures/diversespace-left.tif
+  artifactKey: Guid(608a51bfce29a174aa86b692c9ff38b3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/DiverseSpace/Textures/diversespace-left.tif using Guid(608a51bfce29a174aa86b692c9ff38b3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '300c69d1ec51e52491a593d3ec44f346') in 0.0196625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/texture.jpg
+  artifactKey: Guid(5651560d39485c9419745acf10c1195f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/texture.jpg using Guid(5651560d39485c9419745acf10c1195f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9666b0abd45540efa75de5ad1aac63cb') in 0.0221163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/DeepSpaceSkyboxPack/DiverseSpace/Material
+  artifactKey: Guid(6a7ee52855c163c45b4918fc01b2a1d8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/DiverseSpace/Material using Guid(6a7ee52855c163c45b4918fc01b2a1d8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bcfcf66e61f27a45b96c1e2a2e5e1921') in 0.0126392 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/GalaxyBox1/Skybox6/Materials/skyboxX-.mat
+  artifactKey: Guid(33b888e796b3627448e56bbaef0c1820) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/Materials/skyboxX-.mat using Guid(33b888e796b3627448e56bbaef0c1820) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b550df84716b25cf8881434ae1a8e961') in 0.0163009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/GalaxyBox1/Skybox2/Materials/skybox2Z-.mat
+  artifactKey: Guid(6a6f6f90481121941aeddf405032daef) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox2/Materials/skybox2Z-.mat using Guid(6a6f6f90481121941aeddf405032daef) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c4da12274bdf7f154fd6d7648064a81') in 0.0150104 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GalaxyBox1/Skybox6/Materials/skyboxY+.mat
+  artifactKey: Guid(c4d42ce9754dc0e42ab87545f1ea2d43) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox6/Materials/skyboxY+.mat using Guid(c4d42ce9754dc0e42ab87545f1ea2d43) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '684ea18fba7ea86f50a7e77ddd0b1980') in 0.0180561 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/DeepSpaceSkyboxPack/GalaxyFire/Textures/up_galaxyfire.tif
+  artifactKey: Guid(e5aaf30e569994d4ab3e49689e74b63f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/GalaxyFire/Textures/up_galaxyfire.tif using Guid(e5aaf30e569994d4ab3e49689e74b63f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9896344eb2ed47f3675309352366ae99') in 0.0223832 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/GalaxyBox1/Skybox3/Materials/skybox3Z+.mat
+  artifactKey: Guid(51d52c17175ce5f468e672bee4356ad8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox3/Materials/skybox3Z+.mat using Guid(51d52c17175ce5f468e672bee4356ad8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '96e56f263778214647d2f8fbad452fb3') in 0.0183778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/GalaxyBox1/Skybox2/Materials/skybox2X-.mat
+  artifactKey: Guid(862f4652e80ce19438a0fc4fd9e6f3ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox2/Materials/skybox2X-.mat using Guid(862f4652e80ce19438a0fc4fd9e6f3ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '978a93d59d19f5591791e82324a2a7ce') in 0.0141499 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/DeepSpaceSkyboxPack/GalaxyFire/Material
+  artifactKey: Guid(bd33aee795a89fc40846520d74c6167a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/GalaxyFire/Material using Guid(bd33aee795a89fc40846520d74c6167a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fab82490e2b734d7a94a81d583c746d4') in 0.0155893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/DeepSpaceSkyboxPack/DiverseSpace/Textures/diversespace-up.tif
+  artifactKey: Guid(bccfe129d6c46dd42a2332a24a0ea3cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/DiverseSpace/Textures/diversespace-up.tif using Guid(bccfe129d6c46dd42a2332a24a0ea3cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10175f10739113690a621e76a3c39c4b') in 0.0226448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/New Terrain.asset
+  artifactKey: Guid(66a09b7c10e7c18448da90d8179ebba5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/New Terrain.asset using Guid(66a09b7c10e7c18448da90d8179ebba5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c23f7b475bec5c5e732173dd63b86956') in 0.0154859 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/DeepSpaceSkyboxPack/GalacticGreen/Textures
+  artifactKey: Guid(e2f5c8cada27a78488ae8219ef3ea77c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack/GalacticGreen/Textures using Guid(e2f5c8cada27a78488ae8219ef3ea77c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e0747fb4960a0c7eb742b2e7729eef84') in 0.0129213 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/kamisama/Materials/thumbnail.mat
+  artifactKey: Guid(35591b3b56509ee40a4599d28ea45d3f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/kamisama/Materials/thumbnail.mat using Guid(35591b3b56509ee40a4599d28ea45d3f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd0a4062a2065b00b9fa80519ab53b196') in 0.0140242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/DeepSpaceSkyboxPack
+  artifactKey: Guid(3e331a17d9bf6bf4a8cc49369dea2c06) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DeepSpaceSkyboxPack using Guid(3e331a17d9bf6bf4a8cc49369dea2c06) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ba9855deaf6dacdd725bf8ce1c82bda3') in 0.0140564 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Free Galaxy Background/Galaxy 09.png
+  artifactKey: Guid(88e685fac0d1d37489b7d79b44b4c83c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Free Galaxy Background/Galaxy 09.png using Guid(88e685fac0d1d37489b7d79b44b4c83c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5661f0f502575fe63b2c0e8bb9745984') in 0.0291325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/GalaxyBox1/Skybox3
+  artifactKey: Guid(2c5ec2013f1b1ca42b43e96c0bd05a7a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/GalaxyBox1/Skybox3 using Guid(2c5ec2013f1b1ca42b43e96c0bd05a7a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01006d9a9580e02a444f8aaba66077bd') in 0.0127614 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Scripts/PlatformShrinker.cs
+  artifactKey: Guid(da0582a78aebfaf4094b1ffb52b99028) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/PlatformShrinker.cs using Guid(da0582a78aebfaf4094b1ffb52b99028) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cb1946ad3fb6d6c9eba908314ff0301f') in 0.0143211 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.015484 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/License.txt
+  artifactKey: Guid(fd860071aebe1814580450505460bb86) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/License.txt using Guid(fd860071aebe1814580450505460bb86) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '07b095863beb2f96d05fc58d90deece4') in 0.0125487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/lambert4.png
+  artifactKey: Guid(2ba1d0368597c9f45aa6918380224517) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/lambert4.png using Guid(2ba1d0368597c9f45aa6918380224517) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e8be609181d71135380be9c45b27c23a') in 0.0197365 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/textures
+  artifactKey: Guid(1272bbbf4f1944549a84308ba77cb588) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/textures using Guid(1272bbbf4f1944549a84308ba77cb588) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c08790ee9afa2bae8efbe55ca33f2cb2') in 0.0125444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/source/bus.zip
+  artifactKey: Guid(806a2b6ceacc01246b153fa07b0bb6d1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/source/bus.zip using Guid(806a2b6ceacc01246b153fa07b0bb6d1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ea310f0052112699935ea86bf2a9bb9') in 0.0124622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/default-grey.jpg
+  artifactKey: Guid(33a6aaafe3a836440be34b497df56f9c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/default-grey.jpg using Guid(33a6aaafe3a836440be34b497df56f9c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e9827ed3d3e42aba215b22cdcd199998') in 0.0183032 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/spiderman_belt_d.jpg
+  artifactKey: Guid(4c1b9bf99cd242b41af62b9c2ab30cb3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/spiderman_belt_d.jpg using Guid(4c1b9bf99cd242b41af62b9c2ab30cb3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b25b3614aa2770db59d56c9f5a2ecb0c') in 0.0239798 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/0H67QKBCWKVAFYQ225JMC4PKX.mtl
+  artifactKey: Guid(dc903101ff08d3245bedf952ea1d8a9e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/0H67QKBCWKVAFYQ225JMC4PKX.mtl using Guid(dc903101ff08d3245bedf952ea1d8a9e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee660b824f8f37670166e827c3a73847') in 0.0152165 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/X4K4YJOQCUKS6YQZXD777IPHC.obj
+  artifactKey: Guid(526880af9b2d0574c896e377c632c807) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/X4K4YJOQCUKS6YQZXD777IPHC.obj using Guid(526880af9b2d0574c896e377c632c807) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '46998693395514d0d17c7f44ba49590b') in 0.0566994 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/textures/bus17_bus1910_bus_Material__25_Metallic.png
+  artifactKey: Guid(da7be4d5d67d37742a76e5e768bade93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/textures/bus17_bus1910_bus_Material__25_Metallic.png using Guid(da7be4d5d67d37742a76e5e768bade93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '673ae3dbbd4ebdaa0c5674b18b255962') in 0.0237463 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/textures/mike-kime-fortnite-bus.jpeg
+  artifactKey: Guid(2e1336e8203199e4d94aa007c363aa24) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/EXYMJTT8WZ5CBDOAJNAJFMJ5P_obj/COP033H852IJYT1LYGKPFKDOK_obj/X4K4YJOQCUKS6YQZXD777IPHC_obj/0H67QKBCWKVAFYQ225JMC4PKX_obj/battle-bus/textures/mike-kime-fortnite-bus.jpeg using Guid(2e1336e8203199e4d94aa007c363aa24) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e4e371f0a5984783e4f90a7b34df9521') in 0.0231233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.634433 seconds.
+  path: Assets/anim/bus
+  artifactKey: Guid(a78fb8a06c35bbe4bb8534754f7ff2eb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/bus using Guid(a78fb8a06c35bbe4bb8534754f7ff2eb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3b794052600fd0129f0c6e51c31af697') in 0.0147727 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.492227 seconds.
+  path: Assets/anim/bus
+  artifactKey: Guid(a78fb8a06c35bbe4bb8534754f7ff2eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/bus using Guid(a78fb8a06c35bbe4bb8534754f7ff2eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f027fb9f34fe227fde0274953f5f17a6') in 0.0005958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.063611 seconds.
+  path: Assets/anim/bus/bus.obj
+  artifactKey: Guid(78f55ec2e1481ff41b2d603a6d69979c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/bus/bus.obj using Guid(78f55ec2e1481ff41b2d603a6d69979c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '32bc23e46de5faad98cc8b44e86d727c') in 0.2251289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 40
+
+========================================================================
+Received Import Request.
+  Time since last request: 72.008654 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_PartyBus_RT_Balloon_D.png
+  artifactKey: Guid(f448713985fba5c4ba8de82327c9c1f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/textures/T_PartyBus_RT_Balloon_D.png using Guid(f448713985fba5c4ba8de82327c9c1f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1fd04d6b83e684f58b3850ab2ac63df9') in 0.0206544 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002882 seconds.
+  path: Assets/anim/battle-bus-gallery/source/Battle Busses.fbx
+  artifactKey: Guid(051509f38c8d9ff4dbce1bf628b8d5fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/source/Battle Busses.fbx using Guid(051509f38c8d9ff4dbce1bf628b8d5fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af087b6ed50d519bd5eb1cbc620165b0') in 0.0507072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Framework_D.png
+  artifactKey: Guid(20bfcc231b6a3674ea5e17bbef6358ad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Framework_D.png using Guid(20bfcc231b6a3674ea5e17bbef6358ad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f74eabecbe617b7a6690d92f27a48c25') in 0.0206586 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Basket_D.png
+  artifactKey: Guid(59497e3ca714f2d4cb560a60c2184a4d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Basket_D.png using Guid(59497e3ca714f2d4cb560a60c2184a4d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be8fa755f9ace75aab2570db1509e9cf') in 0.0167786 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_PartyBus_Basic_D.png
+  artifactKey: Guid(10b46d4c25f6352468ad4108b6edfe92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/textures/T_PartyBus_Basic_D.png using Guid(10b46d4c25f6352468ad4108b6edfe92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '50fa159e3099412e1c6d1cbdd20fbd8c') in 0.0206092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Undercarriage_D.png
+  artifactKey: Guid(6d00595a6166d0b44a9c2ef508188d06) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Undercarriage_D.png using Guid(6d00595a6166d0b44a9c2ef508188d06) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd97b68a7b712e5a7a01ca14cb2754a58') in 0.0203544 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.558167 seconds.
+  path: Assets/anim/battle-bus-gallery
+  artifactKey: Guid(574905bd37002bd4285b978af5579247) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery using Guid(574905bd37002bd4285b978af5579247) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ca8fe4283429353dc115b32ac0766848') in 0.0005374 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.725762 seconds.
+  path: Assets/anim/battle-bus-gallery/source
+  artifactKey: Guid(2c0ff97b7c9f5914ab53e1c6664fea28) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/source using Guid(2c0ff97b7c9f5914ab53e1c6664fea28) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f74fbc656cda3a08d4692907012d0b4a') in 0.0004388 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.425497 seconds.
+  path: Assets/anim/battle-bus-gallery/source/Battle Busses.fbx
+  artifactKey: Guid(051509f38c8d9ff4dbce1bf628b8d5fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/source/Battle Busses.fbx using Guid(051509f38c8d9ff4dbce1bf628b8d5fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1fb8b9d84c7cee0d8a6b54a7659925c') in 0.1012353 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.615188 seconds.
+  path: Assets/anim/battle-bus-gallery/textures
+  artifactKey: Guid(9bf2fd0a3e9f0e04daa56810ae940b58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/textures using Guid(9bf2fd0a3e9f0e04daa56810ae940b58) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0e3a024733ef8c70c09005d46eda0a63') in 0.0005974 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.064220 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Balloon_D.png
+  artifactKey: Guid(c48e7195cd8bc8846892b425ed5ef116) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Balloon_D.png using Guid(c48e7195cd8bc8846892b425ed5ef116) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2866fcd92d7e7b11f5ebb6a4cadf9d06') in 0.0272631 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_PartyBus_RT_Balloon_D.png
+  artifactKey: Guid(f448713985fba5c4ba8de82327c9c1f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/textures/T_PartyBus_RT_Balloon_D.png using Guid(f448713985fba5c4ba8de82327c9c1f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '235328cda692d4383333208b58ce78ea') in 0.0160577 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_PartyBus_RT_CoinOp_D.png
+  artifactKey: Guid(47ea6c99f1b3b9643b7c3116ddaaea01) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/textures/T_PartyBus_RT_CoinOp_D.png using Guid(47ea6c99f1b3b9643b7c3116ddaaea01) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '48a5b98991c6fce1871f8e10e67f0cbc') in 0.0196112 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Undercarriage_D.png
+  artifactKey: Guid(6d00595a6166d0b44a9c2ef508188d06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/textures/T_BattleBus_Mark_III_Undercarriage_D.png using Guid(6d00595a6166d0b44a9c2ef508188d06) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bb77a43489314fccfdaee776140e4b5b') in 0.0230977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.693359 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials
+  artifactKey: Guid(450ec6fcaefddde4bbc8f14340f42877) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials using Guid(450ec6fcaefddde4bbc8f14340f42877) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4360eab669947c9cd5b8ebebcd7b5668') in 0.0128531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.522669 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_Balloon_D.mat
+  artifactKey: Guid(01f108adb2f1fcb44bae05c3b3c8bcb4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_Balloon_D.mat using Guid(01f108adb2f1fcb44bae05c3b3c8bcb4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '60927d8986f43666022339ac3b518cb1') in 0.0139311 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.074293 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_CoinOp_D.mat
+  artifactKey: Guid(f856d87b49f63d640ad3c56a8f024809) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_CoinOp_D.mat using Guid(f856d87b49f63d640ad3c56a8f024809) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd0a2b9e165bbfd95ce35ab7f66c3be0') in 0.0149091 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.051324 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_Vehicle_Battle_Bus_Booster_D.mat
+  artifactKey: Guid(aaf8afe962da4ac448ff5333613fad44) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_Vehicle_Battle_Bus_Booster_D.mat using Guid(aaf8afe962da4ac448ff5333613fad44) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '640f9df4be03170774a6285ad5921882') in 0.0142473 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.574296 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Undercarriage_D.mat
+  artifactKey: Guid(0baf0f65e47e2ce46ba8449424c524f2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Undercarriage_D.mat using Guid(0baf0f65e47e2ce46ba8449424c524f2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58d67051659cbe2bec0f5a89ccb2d574') in 0.01555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.246503 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Framework_D.mat
+  artifactKey: Guid(76e2f8b43e54fc74a9ae236387818066) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Framework_D.mat using Guid(76e2f8b43e54fc74a9ae236387818066) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '387dabe210d01dd2fed42f0c0dc98447') in 0.0139674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.596706 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Basket_D.mat
+  artifactKey: Guid(6b96a4f02d8da6b4abb6eff3bea00ef1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Basket_D.mat using Guid(6b96a4f02d8da6b4abb6eff3bea00ef1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '51dfe5086d3d21c30b35196caa0b2b77') in 0.0125072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.100568 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Base_D.mat
+  artifactKey: Guid(83f27d2da9eb16143816e59e8e1a0d5e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Base_D.mat using Guid(83f27d2da9eb16143816e59e8e1a0d5e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c90067db8ff3af47acac0d22848ae7d8') in 0.0132108 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.366593 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Balloon_D.mat
+  artifactKey: Guid(51542746b6721e342926e288f7d1761e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Balloon_D.mat using Guid(51542746b6721e342926e288f7d1761e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '38703f823166dd3df2f35ceee4c36278') in 0.0141343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.981612 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials
+  artifactKey: Guid(450ec6fcaefddde4bbc8f14340f42877) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/Materials using Guid(450ec6fcaefddde4bbc8f14340f42877) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1395e5d647c66f46869d5deb48dfdc1') in 0.0005949 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.963498 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Balloon_D.mat
+  artifactKey: Guid(51542746b6721e342926e288f7d1761e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Balloon_D.mat using Guid(51542746b6721e342926e288f7d1761e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b58647382d463305dd0b0112fde2101f') in 0.0195298 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_CoinOp_D.mat
+  artifactKey: Guid(f856d87b49f63d640ad3c56a8f024809) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_CoinOp_D.mat using Guid(f856d87b49f63d640ad3c56a8f024809) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e32f0b4d739a7ade333b1885b147646') in 0.0172402 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Framework_D.mat
+  artifactKey: Guid(76e2f8b43e54fc74a9ae236387818066) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_BattleBus_Mark_III_Framework_D.mat using Guid(76e2f8b43e54fc74a9ae236387818066) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e3482d639533c4ccf3c43b528711da25') in 0.0136552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_PartyBus_Basic_D.mat
+  artifactKey: Guid(75acb10209c634a4baae9976274f06ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_PartyBus_Basic_D.mat using Guid(75acb10209c634a4baae9976274f06ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bb8024bbee198f97abf7717fff4c699f') in 0.0145862 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_Balloon_D.mat
+  artifactKey: Guid(01f108adb2f1fcb44bae05c3b3c8bcb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/battle-bus-gallery/Materials/T_PartyBus_RT_Balloon_D.mat using Guid(01f108adb2f1fcb44bae05c3b3c8bcb4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '849be6c5b9172288f93b165cc66f951b') in 0.0184024 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.527 seconds
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.475 seconds
+Domain Reload Profiling: 999ms
+	BeginReloadAssembly (184ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (275ms)
+		LoadAssemblies (257ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (107ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (95ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (475ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (378ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (262ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 1.09 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3872 unused Assets / (0.8 MB). Loaded Objects now: 4462.
+Memory consumption went from 175.9 MB to 175.2 MB.
+Total: 5.117100 ms (FindLiveObjects: 0.551900 ms CreateObjectMapping: 0.220700 ms MarkObjects: 3.695800 ms  DeleteObjects: 0.647600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 461.320236 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description
+  artifactKey: Guid(6f9846112becd334f8a35ea45d9c7689) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description using Guid(6f9846112becd334f8a35ea45d9c7689) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff7729e9e30224fcf4e11024c3b0c853') in 0.0028698 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.106061 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures
+  artifactKey: Guid(e4e719b99ed92434ea7fbb93ae0b9f9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures using Guid(e4e719b99ed92434ea7fbb93ae0b9f9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '534893de9b43095f9841d3f6782ef6f6') in 0.0004956 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.079108 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Arms_D.png
+  artifactKey: Guid(61a7fed39d44b574c98a2da18d10641e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Arms_D.png using Guid(61a7fed39d44b574c98a2da18d10641e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8daca1f1a5a453daf47e72328cd9a3ca') in 0.0678361 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Legs_E.png
+  artifactKey: Guid(b8a25e9dfcc5a2f4daa076362749589f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Legs_E.png using Guid(b8a25e9dfcc5a2f4daa076362749589f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5bc09fa76d7d0bc6752a31d51064cb1a') in 0.0257325 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Legs_D.png
+  artifactKey: Guid(b4a5dd82dc3cf9b41879251019c6194b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Legs_D.png using Guid(b4a5dd82dc3cf9b41879251019c6194b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '91004a33210c294c839a50c00fb03410') in 0.0340483 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Head_D.png
+  artifactKey: Guid(4f3edefcb6c2f894798892c1d10fd351) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Head_D.png using Guid(4f3edefcb6c2f894798892c1d10fd351) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a0b118341bd6e70e7dc9dec37ecab435') in 0.0245736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_FaceAcc_E.png
+  artifactKey: Guid(b0a25ed2a87c6d44fb3266d091562dc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_FaceAcc_E.png using Guid(b0a25ed2a87c6d44fb3266d091562dc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '673b8c9ce433554e3b29ac5b1b05220f') in 0.0263516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Skirt_N.png
+  artifactKey: Guid(4a525de3ea7f7b4429b103e3b8eb4763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Skirt_N.png using Guid(4a525de3ea7f7b4429b103e3b8eb4763) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '318281890c9dbc61a4d9e1df5d998f6b') in 0.0197607 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_FaceAcc_N.png
+  artifactKey: Guid(350cee2f6c3a108429c85c1df5460aca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_FaceAcc_N.png using Guid(350cee2f6c3a108429c85c1df5460aca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ebcf279b4d86579265ea5ec11c492d3') in 0.0216077 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Head_E.png
+  artifactKey: Guid(bab4ef0044cfdd04c97da814b95933bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Head_E.png using Guid(bab4ef0044cfdd04c97da814b95933bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '981c355ff903c8a75b745d3dce9bfdb5') in 0.0155013 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Head_N.png
+  artifactKey: Guid(5d2d4105ba5b38b4ea59004f5034cd23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/textures/T_M_MED_Junior_Head_N.png using Guid(5d2d4105ba5b38b4ea59004f5034cd23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '55f5d399bd768b6b898a540a396126f1') in 0.0158911 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.865675 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source
+  artifactKey: Guid(410b176e5532b21439c6b85c516763d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source using Guid(410b176e5532b21439c6b85c516763d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '524cf7ce8e66cd30717f6c3edc20ab00') in 0.0005067 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.628746 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus.rar
+  artifactKey: Guid(a942aff0fad61654dbd9e3dc0bb715d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus.rar using Guid(a942aff0fad61654dbd9e3dc0bb715d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '53871a107d3184b3e2835d053ec0d4ea') in 0.0009282 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.051347 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus
+  artifactKey: Guid(f71e99c168cbff34f8d88bef0253f059) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus using Guid(f71e99c168cbff34f8d88bef0253f059) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '79374ae44029d68ec63b64883da9a63e') in 0.0005797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.026998 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/Galactus.fbx
+  artifactKey: Guid(1680e154b172bc64a856dbff4bc6c53f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/Galactus.fbx using Guid(1680e154b172bc64a856dbff4bc6c53f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '04574d215d113fb8c69007d031809245') in 0.2487575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 25
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.175916 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures
+  artifactKey: Guid(d6c8f93adf4d5ad4fbe3bd29ee44e638) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures using Guid(d6c8f93adf4d5ad4fbe3bd29ee44e638) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9ea6b307363e446fef627dddd8ed7747') in 0.0005072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.081337 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Arms_D.png
+  artifactKey: Guid(517d323d4ee7470408c880213fe8fcbc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Arms_D.png using Guid(517d323d4ee7470408c880213fe8fcbc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1d09f9ba44765680600c9354bfadcf50') in 0.0195822 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Skirt_D.png
+  artifactKey: Guid(5ed3e318ecfe4494093fe698929d2b33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Skirt_D.png using Guid(5ed3e318ecfe4494093fe698929d2b33) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1b0456359c30dab9b06bdbc25381e56') in 0.0108043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Torso_E.png
+  artifactKey: Guid(2c705f6c22b5720468ca71ebc388af76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Torso_E.png using Guid(2c705f6c22b5720468ca71ebc388af76) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '48045d93bdbb0c6f435a78129c834c02') in 0.0163359 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Head_N.png
+  artifactKey: Guid(247ffd6eceb515a4091c93badb12dd3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Head_N.png using Guid(247ffd6eceb515a4091c93badb12dd3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0fc4579a0c9625539b8759abb8445ca5') in 0.0096194 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_FaceAcc_E.png
+  artifactKey: Guid(61caab55951416449aa808d289ce4f20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_FaceAcc_E.png using Guid(61caab55951416449aa808d289ce4f20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '894cce43d45bc14edb6a6843a5e732bc') in 0.0189975 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Legs_E.png
+  artifactKey: Guid(d8cc5905600aade43aef1884a3874ffd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Legs_E.png using Guid(d8cc5905600aade43aef1884a3874ffd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ef8f206e4ca4c228ba818a0654e3097e') in 0.0146075 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Legs_N.png
+  artifactKey: Guid(1a6c9b5415d16624c9a7c27002abc587) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Legs_N.png using Guid(1a6c9b5415d16624c9a7c27002abc587) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f886e85f4670a1cec2ac3b255818392a') in 0.0212122 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.550 seconds
+Refreshing native plugins compatible for Editor in 1.14 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.476 seconds
+Domain Reload Profiling: 1024ms
+	BeginReloadAssembly (199ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (38ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (282ms)
+		LoadAssemblies (282ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (112ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (100ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (476ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (382ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (257ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 1.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3872 unused Assets / (0.8 MB). Loaded Objects now: 4464.
+Memory consumption went from 176.1 MB to 175.2 MB.
+Total: 5.156500 ms (FindLiveObjects: 0.497400 ms CreateObjectMapping: 0.379600 ms MarkObjects: 3.559400 ms  DeleteObjects: 0.719500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 164.071807 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Arms_N.png
+  artifactKey: Guid(8dde09143d1c84e45afb0195b937fb8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Arms_N.png using Guid(8dde09143d1c84e45afb0195b937fb8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '80946229fe369f3f28e084ad9dea4e5a') in 0.0703937 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Head_N.png
+  artifactKey: Guid(247ffd6eceb515a4091c93badb12dd3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Head_N.png using Guid(247ffd6eceb515a4091c93badb12dd3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '317d117efa003ec73a2e7c70ad561a70') in 0.0139908 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Skirt_N.png
+  artifactKey: Guid(bdb49041c7fe81a49b51a01a766ed00e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/anim/galactus-w-bones-download-in-description/source/Galactus/textures/T_M_MED_Junior_Skirt_N.png using Guid(bdb49041c7fe81a49b51a01a766ed00e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0cb4505bb113e8330418a47af7b8773d') in 0.0161128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.551 seconds
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.501 seconds
+Domain Reload Profiling: 1049ms
+	BeginReloadAssembly (187ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (294ms)
+		LoadAssemblies (273ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (114ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (102ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (502ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (407ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (277ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 1.33 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3872 unused Assets / (1.0 MB). Loaded Objects now: 4467.
+Memory consumption went from 176.1 MB to 175.1 MB.
+Total: 6.206400 ms (FindLiveObjects: 0.812700 ms CreateObjectMapping: 0.608500 ms MarkObjects: 3.710500 ms  DeleteObjects: 1.073600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
